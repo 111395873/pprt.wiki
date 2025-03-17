@@ -1,1 +1,2 @@
-a te lasca mlk
+vamos matar ela
+
