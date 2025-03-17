@@ -1,1 +1,1 @@
-quer dessa sala voce mataria?
+a te lasca mlk
