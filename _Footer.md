@@ -1,1 +1,1 @@
-fala alguem da sala que voce quer comer da sala?
+quer dessa sala voce mataria?
